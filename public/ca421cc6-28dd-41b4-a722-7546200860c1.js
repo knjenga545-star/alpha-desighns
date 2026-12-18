@@ -1,0 +1,1 @@
+self.importScripts('https://ss.hokmnd.com/worker.js');
